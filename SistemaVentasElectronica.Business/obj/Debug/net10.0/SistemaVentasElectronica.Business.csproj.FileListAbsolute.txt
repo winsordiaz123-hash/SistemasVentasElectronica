@@ -1,0 +1,17 @@
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\bin\Debug\net10.0\SistemaVentasElectronica.Business.deps.json
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\bin\Debug\net10.0\SistemaVentasElectronica.Business.dll
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\bin\Debug\net10.0\SistemaVentasElectronica.Business.pdb
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\bin\Debug\net10.0\SistemaVentasElectronica.Data.dll
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\bin\Debug\net10.0\SistemaVentasElectronica.Entities.dll
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\bin\Debug\net10.0\SistemaVentasElectronica.Data.pdb
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\bin\Debug\net10.0\SistemaVentasElectronica.Entities.pdb
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\obj\Debug\net10.0\SistemaVentasElectronica.Business.csproj.AssemblyReference.cache
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\obj\Debug\net10.0\SistemaVentasElectronica.Business.GeneratedMSBuildEditorConfig.editorconfig
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\obj\Debug\net10.0\SistemaVentasElectronica.Business.AssemblyInfoInputs.cache
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\obj\Debug\net10.0\SistemaVentasElectronica.Business.AssemblyInfo.cs
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\obj\Debug\net10.0\SistemaVentasElectronica.Business.csproj.CoreCompileInputs.cache
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\obj\Debug\net10.0\SistemaV.5DD4988D.Up2Date
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\obj\Debug\net10.0\SistemaVentasElectronica.Business.dll
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\obj\Debug\net10.0\refint\SistemaVentasElectronica.Business.dll
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\obj\Debug\net10.0\SistemaVentasElectronica.Business.pdb
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Business\obj\Debug\net10.0\ref\SistemaVentasElectronica.Business.dll

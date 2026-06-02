@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SistemaVentasElectronica.Business/SistemaVentasElectronica.Business.csproj" />
+  <Project Path="SistemaVentasElectronica.Data/SistemaVentasElectronica.Data.csproj" />
+  <Project Path="SistemaVentasElectronica.Entities/SistemaVentasElectronica.Entities.csproj" />
+  <Project Path="SistemaVentasElectronica/SistemaVentasElectronica.UI.csproj" />
+</Solution>

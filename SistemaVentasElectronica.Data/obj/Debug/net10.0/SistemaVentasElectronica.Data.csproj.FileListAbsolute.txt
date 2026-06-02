@@ -1,0 +1,15 @@
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\bin\Debug\net10.0\SistemaVentasElectronica.Data.deps.json
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\bin\Debug\net10.0\SistemaVentasElectronica.Data.dll
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\bin\Debug\net10.0\SistemaVentasElectronica.Data.pdb
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\bin\Debug\net10.0\SistemaVentasElectronica.Entities.dll
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\bin\Debug\net10.0\SistemaVentasElectronica.Entities.pdb
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\obj\Debug\net10.0\SistemaVentasElectronica.Data.csproj.AssemblyReference.cache
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\obj\Debug\net10.0\SistemaVentasElectronica.Data.GeneratedMSBuildEditorConfig.editorconfig
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\obj\Debug\net10.0\SistemaVentasElectronica.Data.AssemblyInfoInputs.cache
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\obj\Debug\net10.0\SistemaVentasElectronica.Data.AssemblyInfo.cs
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\obj\Debug\net10.0\SistemaVentasElectronica.Data.csproj.CoreCompileInputs.cache
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\obj\Debug\net10.0\SistemaV.11D4A0F9.Up2Date
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\obj\Debug\net10.0\SistemaVentasElectronica.Data.dll
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\obj\Debug\net10.0\refint\SistemaVentasElectronica.Data.dll
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\obj\Debug\net10.0\SistemaVentasElectronica.Data.pdb
+G:\Actividad_2.1\PROYECTO IDS\SistemaVentasElectronica\SistemaVentasElectronica.Data\obj\Debug\net10.0\ref\SistemaVentasElectronica.Data.dll
